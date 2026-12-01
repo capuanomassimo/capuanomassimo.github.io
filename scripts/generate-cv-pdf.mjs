@@ -189,8 +189,9 @@ try {
   if (!researchResponse || !researchResponse.ok()) throw new Error("Research page failed to load");
   const researchText = await page.locator("body").innerText();
   const expectedCurrentResearch = [
-    "My research interests include asset pricing, derivatives, sustainable finance, and systemic risk.",
-    "Research projects and working papers will be added here."
+    "My research interests lie in financial economics",
+    "Asset Pricing and Derivatives",
+    "Sustainable Finance and Geopolitical Risk"
   ];
   for (const expected of expectedCurrentResearch) {
     if (!researchText.includes(expected)) {
