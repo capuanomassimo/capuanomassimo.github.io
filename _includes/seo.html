@@ -109,7 +109,7 @@ Twitter username (site.twitter.username), matching upstream behavior.
 {% if site.social %}
   <script type="application/ld+json">
     {
-      "@context" : "http://schema.org",
+      "@context" : "https://schema.org",
       "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
       "name" : {{ site.social.name | default: site.name | append: "" | jsonify | replace: "<", '\u003c' }},
       "url" : {{ seo_url | jsonify }},
@@ -117,6 +117,15 @@ Twitter username (site.twitter.username), matching upstream behavior.
     }
   </script>
 {% endif %}
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": {{ site.name | jsonify }},
+    "url": {{ seo_url | jsonify }}
+  }
+</script>
 
 {% if site.google_site_verification %}
   <meta name="google-site-verification" content="{{ site.google_site_verification }}" />

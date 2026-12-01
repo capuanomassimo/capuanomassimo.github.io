@@ -136,7 +136,7 @@ atom_feed:
 
 
 # SEO Related
-google_site_verification :
+google_site_verification : "ZoONqRPlLkfxux9oBzuQHjTmIwKmbiSiGwULLBYDaI8"
 bing_site_verification   :
 alexa_site_verification  :
 yandex_site_verification :
@@ -150,13 +150,20 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : og-image.png   # Social media default site image (lives in /images/)
-og_description           :  # Social media default site image description
+og_description           : "Personal and academic website of Massimo Capuano, PhD Student in Economics and Finance at Università Cattolica del Sacro Cuore in Milan, Italy."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type: Person
+  name: "Massimo Capuano"
+  links:
+    - "https://capuanomassimo.github.io/"
+    - "https://scholar.google.com/citations?hl=it&user=lBefy_EAAAAJ"
+    - "https://publires.unicatt.it/it/persons/massimo-capuano/"
+    - "https://orcid.org/0009-0001-6946-6293"
+    - "https://www.researchgate.net/profile/Massimo-Capuano"
+    - "https://www.linkedin.com/in/mascapuano"
+    - "https://github.com/capuanomassimo"
 
 
 # Analytics

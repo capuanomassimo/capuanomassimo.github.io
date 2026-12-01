@@ -2,6 +2,7 @@
 permalink: /
 title: "About me"
 author_profile: true
+description: "Personal and academic website of Massimo Capuano, PhD Student in Economics and Finance at Università Cattolica del Sacro Cuore in Milan, Italy. Research interests include asset pricing, derivatives, risk management, and sustainable finance."
 redirect_from:
   - /about/
   - /about.html

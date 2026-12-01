@@ -2,6 +2,7 @@
 title: "Research"
 permalink: /research/
 author_profile: true
+description: "Research overview of Massimo Capuano, PhD Student in Economics and Finance at Università Cattolica del Sacro Cuore in Milan. Research areas include asset pricing, derivatives, financial risk management, systemic risk, sustainable finance, and digital assets."
 ---
 
 ## Research Overview
