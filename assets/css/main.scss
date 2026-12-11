@@ -1187,4 +1187,8 @@ html[data-theme="dark"] .research-publication-meta {
   }
 }
 
-
+/* Remove the footer band and its separator lines */
+.page__footer {
+  display: none !important;
+  border: 0 !important;
+}
