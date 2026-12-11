@@ -17,6 +17,6 @@ Welcome! I am a {{ profile.role }} at the [{{ profile.institution }}]({{ profile
 
 My research interests include asset pricing, derivatives, risk management, and sustainable finance.
 
-I hold a Master of Science in Banking and Finance from the [{{ msc.institution }}]({{ profile.institution_url }}) and a Bachelor's Degree in Business Administration from the [{{ bsc.institution }}](https://www.unipg.it/). I also completed an Erasmus exchange at [{{ erasmus.institution }}](https://www.kozminski.edu.pl/) and the Advanced Risk and Portfolio Management (ARPM) Bootcamp.
+I hold a Master of Science in Banking and Finance from the [{{ msc.institution }}]({{ profile.institution_url }}) and a Bachelor's Degree in Business Administration from the [{{ bsc.institution }}](https://www.unipg.it/). I also completed an Erasmus exchange at [{{ erasmus.institution }}](https://www.kozminski.edu.pl/) and the Advanced Risk and Portfolio Management (ARPM) Bootcamp at [New York University](https://www.nyu.edu/).
 
 You can explore my [research](/research/), [publications](/publications/) and [curriculum vitae](/cv/), or consult my [Google Scholar profile]({{ profile.links.google_scholar }}) and [institutional page]({{ profile.links.institutional }}).
