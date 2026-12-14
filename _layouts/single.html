@@ -27,6 +27,9 @@ layout: default
       {% if page.url == "/" %}
         {% assign profile = site.data.academic_profile.profile %}
         <section class="mobile-profile" aria-label="Profile and contact information">
+          {% if profile.avatar %}
+          <img class="mobile-profile__avatar" src="{{ '/images/' | append: profile.avatar | relative_url }}" alt="{{ profile.name }}" fetchpriority="high" />
+          {% endif %}
           <h2 class="mobile-profile__name">{{ profile.name }}</h2>
           <p class="mobile-profile__role">{{ profile.role }}</p>
           <nav class="mobile-profile__links" aria-label="Contact and academic profiles">

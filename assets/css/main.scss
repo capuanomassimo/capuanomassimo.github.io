@@ -84,10 +84,30 @@ a {
   display: none;
 }
 
-/* Hide the author avatar until a profile photo is added */
-.sidebar .author__avatar,
-.author__avatar {
-  display: none !important;
+/* Circular academic profile photo */
+.sidebar div.author__avatar {
+  display: block;
+  width: 160px;
+  height: 160px;
+  margin: 0 auto 1.1rem;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.sidebar div.author__avatar > img.author__avatar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  padding: 0;
+  border: 2px solid var(--global-border-color);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 82%;
+}
+
+.sidebar .author__content {
+  text-align: center;
 }
 
 
@@ -226,6 +246,18 @@ a {
     padding: 1.35rem 1.15rem 1.45rem;
     background: var(--mobile-profile-bg);
     border-bottom: 1px solid var(--mobile-profile-border);
+  }
+
+  .mobile-profile__avatar {
+    display: block;
+    width: 112px;
+    height: 112px;
+    margin: 0 auto 1rem;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 82%;
+    box-shadow: 0 2px 8px rgba(20, 43, 77, 0.12);
   }
 
   .mobile-profile__name {
